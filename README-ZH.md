@@ -30,7 +30,7 @@
 | :-- | :-- | :-- |
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | 作品 | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| 作品 | 03 · Media Downloader | [`/media-downloader`](https://eyver.my/media-downloader) |
+| 作品 | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
 | 作品 | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
@@ -59,11 +59,11 @@
   <img src="./assets/work/monad/iphone.webp" alt="Monad：iPhone 上的运动员训练周" width="445">
 </p>
 
-**作品 03：[Media Downloader](https://github.com/eyversd/media-downloader)。** 一个开源 Chrome 扩展：侧边栏会从任意网页下载图片、GIF 和视频，优先处理屏幕上正在打开的内容，并把流媒体视频交给本地 yt-dlp 引擎。这一行会展开 29 秒的产品短片和三张图片。
+**作品 03：[Grabo](https://eyver.my/media-downloader/)。** 适用于 Chrome 和 Edge 的开源扩展：一键保存你在任意网站上打开的视频、图片或 GIF，流媒体视频由本地 yt-dlp 引擎处理。这一行会展开 17 秒的产品短片和三张图片。
 
 <p align="center">
-  <img src="./assets/work/media-downloader/portada.webp" alt="Media Downloader：Wikipedia 和 YouTube 旁的侧边栏" width="445">
-  <img src="./assets/work/media-downloader/pantallas.webp" alt="Media Downloader：打开的照片、打开的视频和 GIF 动图" width="445">
+  <img src="./assets/work/grabo/portada.webp" alt="Grabo：侧边栏正在下载 YouTube 视频" width="445">
+  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo：打开的视频、打开的照片和 GIF 动图" width="445">
 </p>
 
 **作品 04：[Rostra Pro](https://rostrapro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 35 秒的产品视频和两张图片。代码为私有。

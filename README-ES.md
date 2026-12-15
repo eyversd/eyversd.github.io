@@ -30,7 +30,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | :-- | :-- | :-- |
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| Trabajos | 03 · Media Downloader | [`/media-downloader`](https://eyver.my/media-downloader) |
+| Trabajos | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
 | Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
@@ -59,11 +59,11 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/monad/iphone.webp" alt="Monad: semana de entrenamiento del atleta en iPhone" width="445">
 </p>
 
-**Trabajo 03: [Media Downloader](https://github.com/eyversd/media-downloader).** Extensión de Chrome de código abierto: un panel lateral que descarga imágenes, GIF y vídeos de cualquier web, empezando por lo que tienes abierto en pantalla, y pasa los vídeos en streaming a un motor local con yt-dlp. La fila abre un vídeo del producto de 29 segundos y tres imágenes.
+**Trabajo 03: [Grabo](https://eyver.my/media-downloader/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres imágenes.
 
 <p align="center">
-  <img src="./assets/work/media-downloader/portada.webp" alt="Media Downloader: panel lateral junto a Wikipedia y YouTube" width="445">
-  <img src="./assets/work/media-downloader/pantallas.webp" alt="Media Downloader: foto abierta, vídeo abierto y GIF animados" width="445">
+  <img src="./assets/work/grabo/portada.webp" alt="Grabo: panel lateral grabando un vídeo de YouTube" width="445">
+  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: vídeo abierto, foto abierta y GIF animado" width="445">
 </p>
 
 **Trabajo 04: [Rostra Pro](https://rostrapro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y dos imágenes. El código es privado.

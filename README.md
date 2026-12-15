@@ -30,7 +30,7 @@ The site is one static page with no build step and no framework. Each section op
 | :-- | :-- | :-- |
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Work | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| Work | 03 · Media Downloader | [`/media-downloader`](https://eyver.my/media-downloader) |
+| Work | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
 | Work | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
@@ -59,11 +59,11 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/monad/iphone.webp" alt="Monad: athlete training week on iPhone" width="445">
 </p>
 
-**Work 03: [Media Downloader](https://github.com/eyversd/media-downloader).** An open source Chrome extension: a side panel that downloads images, GIFs and videos from any page, starting with what is open on screen, and hands streamed video to a local yt-dlp engine. The row opens a 29-second product film and three images.
+**Work 03: [Grabo](https://eyver.my/media-downloader/).** An open source extension for Chrome and Edge: one button saves the video, photo or GIF you have open on any website, with a local yt-dlp engine for streamed video. The row opens a 17-second product film and three images.
 
 <p align="center">
-  <img src="./assets/work/media-downloader/portada.webp" alt="Media Downloader: side panel next to Wikipedia and YouTube" width="445">
-  <img src="./assets/work/media-downloader/pantallas.webp" alt="Media Downloader: open photo, open video and animated GIFs" width="445">
+  <img src="./assets/work/grabo/portada.webp" alt="Grabo: side panel recording a YouTube video" width="445">
+  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: open video, open photo and animated GIF" width="445">
 </p>
 
 **Work 04: [Rostra Pro](https://rostrapro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 35-second product film and two images. The code is private.
